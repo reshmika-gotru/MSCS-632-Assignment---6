@@ -1,0 +1,196 @@
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 2
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 4
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 5
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 6
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 7
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 8
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 9
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 10
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 04, 2025 3:05:39 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 04, 2025 3:05:39 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 2
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 3
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 6
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 4
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 5
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 7
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 10
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 8
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 9
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 05, 2025 1:39:50 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 05, 2025 1:39:50 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 2
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 4
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 5
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 6
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 7
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 8
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 9
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 10
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 05, 2025 2:12:12 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 05, 2025 2:12:12 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 2
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 4
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 5
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 6
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 7
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 8
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 9
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 10
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 05, 2025 2:28:37 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 05, 2025 2:28:37 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 1
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 5
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 4
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 2
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 6
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 7
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 8
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 9
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 10
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 08, 2025 3:15:04 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 08, 2025 3:15:04 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 2
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 4
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 5
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 6
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 7
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 9
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 8
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 10
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 08, 2025 3:21:06 PM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 08, 2025 3:21:06 PM RideSharingSystem main
+INFO: All rides processed.
+Aug 09, 2025 8:28:52 AM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 1
+Aug 09, 2025 8:28:52 AM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 2
+Aug 09, 2025 8:28:52 AM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 3
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 4
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 5
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 6
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 9
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-2 processing Ride ID: 8
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-1 processing Ride ID: 7
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-3 processing Ride ID: 10
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-2 finished processing.
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-1 finished processing.
+Aug 09, 2025 8:28:53 AM RideProcessor run
+INFO: pool-1-thread-3 finished processing.
+Aug 09, 2025 8:28:53 AM RideSharingSystem main
+INFO: All rides processed.
