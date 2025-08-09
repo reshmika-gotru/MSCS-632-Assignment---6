@@ -87,6 +87,6 @@ public class RideSharingSystem {
             logger.warning("Executor interrupted.");
         }
 
-        logger.info("All rides processed.");
+        logger.info("All rides are processed.");
     }
 }
